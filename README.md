@@ -12,6 +12,8 @@ Użytkownik posiada zdjęcie samochodu, ale nie ma narzędzia, które pozwoliło
 ## 👥 Zespół
 Projekt został stworzony przez 4-osobowy zespół studentów.
 
+Moim zadaniem w projekcie było stworzenie Frontendu.
+
 ## ✨ Funkcje
 
 - 📸 **Rozpoznawanie po zdjęciu** – prześlij obraz samochodu i otrzymaj jego identyfikację
